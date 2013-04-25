@@ -108,4 +108,5 @@
 * TV2 Sumo - Issue #178 
 * Watchever App - Issue #141 
 * World Pay App - Issue #216 
-* XFinity TV Player - Issue #137 
+* XFinity TV Player - Issue #137
+* Zenprise MDM - Issue #149 
